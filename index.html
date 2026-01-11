@@ -1,0 +1,1508 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estudio Jurídico Zavala | Dra. Anahí Zavala - Abogada Matrícula Provincial y Federal</title>
+    <meta name="description" content="Estudio jurídico especializado en derecho laboral, penal, familia y más. Dra. Anahí Zavala con matrícula provincial y federal.">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* ========== VARIABLES ========== */
+        :root {
+            --color-primary: #563232;
+            --color-secondary: #b2807f;
+            --color-accent: #f9cad2;
+            --color-white: #ffffff;
+            --color-dark: #2d1a1a;
+            --color-gray: #6d5a5a;
+            
+            --font-primary: 'Montserrat', sans-serif;
+            --font-secondary: 'Cormorant', serif;
+            
+            --transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            --shadow: 0 4px 20px rgba(86, 50, 50, 0.15);
+        }
+
+        /* ========== RESET ========== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-primary);
+            color: var(--color-dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+            background-color: var(--color-white);
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        /* ========== UTILITIES ========== */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .section__title {
+            font-family: var(--font-secondary);
+            font-size: 3.2rem;
+            font-weight: 600;
+            color: var(--color-primary);
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .section__subtitle {
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--color-secondary);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 0.5rem;
+            display: inline-block;
+        }
+
+        .section__description {
+            font-size: 1.05rem;
+            color: var(--color-gray);
+            max-width: 700px;
+            line-height: 1.8;
+        }
+
+        /* ========== BUTTONS ========== */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 1.1rem 2.5rem;
+            font-weight: 600;
+            font-size: 0.9rem;
+            border-radius: 0;
+            transition: var(--transition);
+            cursor: pointer;
+            border: none;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-family: var(--font-primary);
+        }
+
+        .btn--primary {
+            background-color: var(--color-accent);
+            color: var(--color-primary);
+            font-weight: 700;
+        }
+
+        .btn--primary:hover {
+            background-color: var(--color-secondary);
+            color: var(--color-white);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+
+        .btn--outline {
+            background-color: transparent;
+            color: var(--color-white);
+            border: 2px solid var(--color-white);
+        }
+
+        .btn--outline:hover {
+            background-color: var(--color-white);
+            color: var(--color-primary);
+        }
+
+        /* ========== HEADER ========== */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: var(--color-white);
+            z-index: 1000;
+            transition: var(--transition);
+            padding: 1.5rem 0;
+            box-shadow: var(--shadow);
+        }
+
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo-wrapper img {
+            height: 60px;
+            width: auto;
+        }
+
+        .nav__menu {
+            display: flex;
+            align-items: center;
+        }
+
+        .nav__list {
+            display: flex;
+            gap: 2.5rem;
+            align-items: center;
+        }
+
+        .nav__link {
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            color: var(--color-primary);
+            transition: var(--transition);
+            text-transform: uppercase;
+        }
+
+        .nav__link:hover {
+            color: var(--color-accent);
+        }
+
+        .nav__toggle {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--color-primary);
+        }
+
+        .nav__close {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--color-white);
+        }
+
+        /* ========== HERO SECTION ========== */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: var(--color-primary);
+            position: relative;
+            overflow: hidden;
+            padding: 14rem 0 4rem;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('https://images.unsplash.com/photo-1436450412740-6b988f486c6b?w=1600&q=80') center/cover no-repeat fixed;
+            filter: grayscale(100%);
+            z-index: 0;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #f9cad2;
+            mix-blend-mode: multiply;
+            opacity: 0.95;
+            z-index: 1;
+        }
+
+        .hero__overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(86, 50, 50, 0.60);
+            z-index: 2;
+        }
+
+        .hero__container {
+            position: relative;
+            z-index: 3;
+            text-align: center;
+            max-width: 900px;
+        }
+
+        .hero__logo {
+            margin-bottom: 3rem;
+            display: none;
+        }
+
+        .hero__title {
+            font-family: var(--font-secondary);
+            font-size: 4rem;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+            color: var(--color-white);
+        }
+
+        .hero__subtitle {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            color: var(--color-white);
+            line-height: 1.8;
+            font-weight: 300;
+        }
+
+        .hero__description {
+            font-size: 1.1rem;
+            margin-bottom: 3rem;
+            color: var(--color-white);
+            line-height: 1.8;
+            font-weight: 400;
+            max-width: 750px;
+            margin-left: auto;
+            margin-right: auto;
+            opacity: 0.95;
+        }
+
+        .hero__buttons {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 4rem;
+        }
+
+        /* ========== INTRO SECTION ========== */
+        .intro {
+            padding: 8rem 0;
+            background-color: var(--color-white);
+        }
+
+        .intro__wrapper {
+            display: grid;
+            grid-template-columns: 0.8fr 1.2fr;
+            gap: 5rem;
+            align-items: center;
+        }
+
+        .intro__image {
+            position: relative;
+        }
+
+        .intro__image img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            filter: grayscale(20%);
+        }
+
+        .intro__image::after {
+            content: '';
+            position: absolute;
+            bottom: -20px;
+            right: -20px;
+            width: 100%;
+            height: 100%;
+            border: 3px solid var(--color-accent);
+            z-index: -1;
+        }
+
+        .intro__content h2 {
+            font-family: var(--font-secondary);
+            font-size: 2.8rem;
+            font-weight: 600;
+            color: var(--color-primary);
+            margin-bottom: 2rem;
+        }
+
+        .intro__content p {
+            font-size: 1.05rem;
+            line-height: 1.9;
+            color: var(--color-gray);
+            margin-bottom: 1.5rem;
+        }
+
+        .intro__credentials {
+            display: flex;
+            gap: 2rem;
+            margin-top: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .credential-badge {
+            padding: 1rem 2rem;
+            background-color: var(--color-accent);
+            border-left: 4px solid var(--color-primary);
+        }
+
+        .credential-badge__title {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--color-primary);
+            font-weight: 700;
+            margin-bottom: 0.25rem;
+        }
+
+        .credential-badge__text {
+            font-size: 0.95rem;
+            color: var(--color-dark);
+            font-weight: 500;
+        }
+
+        /* ========== SERVICES SECTION ========== */
+        .services {
+            padding: 8rem 0;
+            background-color: var(--color-accent);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .services::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('https://images.unsplash.com/photo-1521587760476-6c12a4b040da?w=1600&q=80') center/cover no-repeat fixed;
+            filter: grayscale(100%);
+            opacity: 0.05;
+            z-index: 0;
+        }
+
+        .services .container {
+            position: relative;
+            z-index: 2;
+        }
+
+        .services__header {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 5rem;
+        }
+
+        .services__grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+
+        .service-card {
+            background-color: var(--color-white);
+            padding: 3rem 2rem;
+            text-align: center;
+            transition: var(--transition);
+            border-bottom: 4px solid transparent;
+        }
+
+        .service-card:hover {
+            border-bottom-color: var(--color-primary);
+            transform: translateY(-10px);
+            box-shadow: var(--shadow);
+        }
+
+        .service-card__icon {
+            width: 70px;
+            height: 70px;
+            background-color: var(--color-accent);
+            color: var(--color-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            margin: 0 auto 1.5rem;
+            border-radius: 50%;
+        }
+
+        .service-card__title {
+            font-family: var(--font-secondary);
+            font-size: 1.4rem;
+            color: var(--color-primary);
+            margin-bottom: 0.75rem;
+            font-weight: 600;
+        }
+
+        .service-card__description {
+            font-size: 0.95rem;
+            color: var(--color-gray);
+            line-height: 1.6;
+        }
+
+        /* ========== WHY SECTION ========== */
+        .why {
+            padding: 8rem 0;
+            background-color: var(--color-white);
+        }
+
+        .why__header {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 5rem;
+        }
+
+        .why__grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 3rem;
+        }
+
+        .why-item {
+            display: flex;
+            gap: 2rem;
+            align-items: flex-start;
+        }
+
+        .why-item__number {
+            width: 60px;
+            height: 60px;
+            background-color: var(--color-primary);
+            color: var(--color-white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-secondary);
+            font-size: 1.8rem;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        .why-item__content h3 {
+            font-family: var(--font-secondary);
+            font-size: 1.5rem;
+            color: var(--color-primary);
+            margin-bottom: 0.75rem;
+            font-weight: 600;
+        }
+
+        .why-item__content p {
+            font-size: 1rem;
+            color: var(--color-gray);
+            line-height: 1.7;
+        }
+
+        /* ========== CTA SECTION ========== */
+        .cta {
+            padding: 8rem 0;
+            background-color: var(--color-primary);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('https://images.unsplash.com/photo-1505664194779-8beaceb93744?w=1600&q=80') center/cover no-repeat fixed;
+            filter: grayscale(100%);
+            z-index: 0;
+        }
+
+        .cta::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #f9cad2;
+            mix-blend-mode: multiply;
+            opacity: 0.95;
+            z-index: 1;
+        }
+
+        .cta__overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(86, 50, 50, 0.45);
+            z-index: 2;
+        }
+
+        .cta__content {
+            max-width: 700px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 3;
+        }
+
+        .cta__content h2 {
+            font-family: var(--font-secondary);
+            font-size: 3rem;
+            color: var(--color-white);
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+        }
+
+        .cta__content p {
+            font-size: 1.15rem;
+            color: var(--color-white);
+            margin-bottom: 3rem;
+            line-height: 1.8;
+            opacity: 0.95;
+        }
+
+        /* ========== CONTACT SECTION ========== */
+        .contact {
+            padding: 8rem 0;
+            background-color: var(--color-white);
+        }
+
+        .contact__header {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 5rem;
+        }
+
+        .contact__wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+
+        .contact__info {
+            background-color: var(--color-accent);
+            padding: 3rem 2.5rem;
+        }
+
+        .contact__info h3 {
+            font-family: var(--font-secondary);
+            font-size: 2rem;
+            color: var(--color-primary);
+            margin-bottom: 2rem;
+            font-weight: 600;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid rgba(86, 50, 50, 0.2);
+        }
+
+        .contact-item:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+
+        .contact-item__icon {
+            width: 50px;
+            height: 50px;
+            background-color: var(--color-primary);
+            color: var(--color-white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.25rem;
+            flex-shrink: 0;
+            border-radius: 50%;
+        }
+
+        .contact-item__content h4 {
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--color-primary);
+        }
+
+        .contact-item__content p,
+        .contact-item__content a {
+            color: var(--color-dark);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .contact-item__content a:hover {
+            color: var(--color-primary);
+        }
+
+        .contact__form {
+            background-color: var(--color-white);
+            padding: 3rem 2.5rem;
+            border: 1px solid var(--color-accent);
+        }
+
+        .contact__form h3 {
+            font-family: var(--font-secondary);
+            font-size: 2rem;
+            color: var(--color-primary);
+            margin-bottom: 2rem;
+            font-weight: 600;
+        }
+
+        .form__group {
+            margin-bottom: 2rem;
+        }
+
+        .form__group label {
+            display: block;
+            font-weight: 600;
+            color: var(--color-primary);
+            margin-bottom: 0.75rem;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .form__group input,
+        .form__group textarea {
+            width: 100%;
+            padding: 1.2rem;
+            border: 1px solid var(--color-accent);
+            background-color: var(--color-white);
+            font-family: var(--font-primary);
+            font-size: 0.95rem;
+            transition: var(--transition);
+            border-radius: 0;
+            color: var(--color-dark);
+        }
+
+        .form__group input:focus,
+        .form__group textarea:focus {
+            outline: none;
+            border-color: var(--color-primary);
+        }
+
+        .form__group textarea {
+            resize: vertical;
+            min-height: 150px;
+        }
+
+        .form__submit {
+            width: 100%;
+            justify-content: center;
+        }
+
+        /* ========== MAP SECTION ========== */
+        .map {
+            background-color: var(--color-white);
+        }
+
+        .map__container {
+            height: 450px;
+            width: 100%;
+        }
+
+        .map__container iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        /* ========== FOOTER ========== */
+        .footer {
+            background-color: var(--color-primary);
+            color: var(--color-accent);
+            padding: 4rem 0 2rem;
+        }
+
+        .footer__grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 4rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer__brand .logo-wrapper {
+            margin-bottom: 1.5rem;
+            display: flex !important;
+        }
+
+        .footer__brand .logo-wrapper img {
+            height: 80px;
+            filter: brightness(0) saturate(100%) invert(90%) sepia(19%) saturate(697%) hue-rotate(289deg) brightness(102%) contrast(97%);
+        }
+
+        .footer__description {
+            font-size: 0.95rem;
+            line-height: 1.8;
+            margin-bottom: 2rem;
+        }
+
+        .footer__social {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .footer__social a {
+            width: 45px;
+            height: 45px;
+            background-color: rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            color: var(--color-white);
+            transition: var(--transition);
+            font-size: 1.1rem;
+        }
+
+        .footer__social a:hover {
+            background-color: var(--color-white);
+            color: var(--color-primary);
+        }
+
+        .footer__section h4 {
+            font-size: 0.85rem;
+            color: var(--color-white);
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .footer__links {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .footer__links a,
+        .footer__links li {
+            color: var(--color-accent);
+            font-size: 0.9rem;
+            transition: var(--transition);
+        }
+
+        .footer__links a:hover {
+            color: var(--color-white);
+            padding-left: 5px;
+        }
+
+        .footer__bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 2rem;
+            text-align: center;
+            font-size: 0.85rem;
+        }
+
+        .footer__bottom a {
+            color: var(--color-white);
+            font-weight: 600;
+        }
+
+        /* ========== WHATSAPP FLOAT ========== */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            width: 65px;
+            height: 65px;
+            background-color: #25D366;
+            color: var(--color-white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            box-shadow: 0 4px 20px rgba(37, 211, 102, 0.5);
+            z-index: 999;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+        }
+
+        .whatsapp-float.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 25px rgba(37, 211, 102, 0.6);
+        }
+
+        /* ========== RESPONSIVE ========== */
+        @media screen and (max-width: 1024px) {
+            .intro__wrapper {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .intro__image::after {
+                display: none;
+            }
+
+            .intro__credentials {
+                justify-content: center;
+            }
+
+            .services__grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .why__grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact__wrapper {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media screen and (max-width: 768px) {
+            .header {
+                padding: 2.5rem 0;
+            }
+
+            .header.scrolled {
+                padding: 2rem 0;
+            }
+
+            .nav {
+                position: relative;
+            }
+
+            .logo-wrapper {
+                position: absolute;
+                left: 50%;
+                transform: translateX(-50%);
+            }
+
+            .logo-wrapper img {
+                height: 50px;
+            }
+
+            .nav__toggle {
+                display: block;
+                margin-left: auto;
+            }
+
+            .nav__menu {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 100%;
+                height: 100vh;
+                background-color: var(--color-primary);
+                flex-direction: column;
+                justify-content: flex-start;
+                align-items: center;
+                padding-top: 5rem;
+                transition: var(--transition);
+            }
+
+            .nav__menu.active {
+                right: 0;
+            }
+
+            .nav__list {
+                flex-direction: column;
+                gap: 2rem;
+            }
+
+            .nav__link {
+                font-size: 1.25rem;
+                color: var(--color-white);
+            }
+
+            .nav__close {
+                display: block;
+                position: absolute;
+                top: 2rem;
+                right: 2rem;
+            }
+
+            .hero {
+                padding-top: 16rem;
+            }
+
+            .hero__title {
+                font-size: 2.5rem;
+            }
+
+            .hero__logo img {
+                max-width: 250px;
+            }
+
+            .section__title {
+                font-size: 2.2rem;
+                text-align: center;
+            }
+
+            .section__subtitle {
+                text-align: center;
+                display: block;
+            }
+
+            .section__description {
+                text-align: center;
+            }
+
+            .intro__content h2 {
+                text-align: center;
+            }
+
+            .intro__content p {
+                text-align: center;
+            }
+
+            .services__grid {
+                grid-template-columns: 1fr;
+            }
+
+            .why-item {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+
+            .contact-item {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+
+            .contact__form h3,
+            .contact__info h3 {
+                text-align: center;
+            }
+
+            .form__group label {
+                text-align: center;
+            }
+
+            .footer__grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .footer__brand .logo-wrapper {
+                justify-content: center;
+                position: static;
+                transform: none;
+            }
+
+            .footer__social {
+                justify-content: center;
+            }
+
+            .footer__links {
+                align-items: center;
+            }
+        }
+
+        @media screen and (max-width: 576px) {
+            .hero {
+                padding-top: 12rem;
+            }
+
+            .hero__title {
+                font-size: 2rem;
+            }
+
+            .section__title {
+                font-size: 1.8rem;
+            }
+
+            .intro__content h2 {
+                font-size: 2rem;
+            }
+
+            .btn {
+                padding: 1rem 2rem;
+                font-size: 0.8rem;
+            }
+
+            .whatsapp-float {
+                width: 60px;
+                height: 60px;
+                bottom: 1.5rem;
+                right: 1.5rem;
+                font-size: 1.75rem;
+            }
+        }
+
+        @media screen and (max-width: 400px) {
+            .hero__title {
+                font-size: 1.7rem;
+            }
+
+            .logo-wrapper img {
+                height: 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+    
+    <!-- HEADER / NAVBAR -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#inicio" class="logo-wrapper">
+                <img src="./logo.png" alt="Estudio Jurídico Zavala">
+            </a>
+            
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#inicio" class="nav__link">Inicio</a></li>
+                    <li class="nav__item"><a href="#nosotros" class="nav__link">Nosotros</a></li>
+                    <li class="nav__item"><a href="#servicios" class="nav__link">Servicios</a></li>
+                    <li class="nav__item"><a href="#contacto" class="nav__link">Contacto</a></li>
+                </ul>
+                
+                <div class="nav__close" id="nav-close">
+                    <i class="fas fa-times"></i>
+                </div>
+            </div>
+            
+            <div class="nav__toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="inicio">
+        <div class="hero__overlay"></div>
+        <div class="hero__container container">
+            <h1 class="hero__title">Estudio Jurídico Zavala</h1>
+            <p class="hero__subtitle">
+                Dra. Anahí Zavala - Matrícula Provincial y Federal
+            </p>
+            <p class="hero__description">
+                Asesoramiento legal integral y profesional en múltiples áreas del derecho. 
+                Atención personalizada, experiencia comprobada y compromiso con cada caso. 
+                Tu problema legal merece la mejor solución.
+            </p>
+            
+            <div class="hero__buttons">
+                <a href="#contacto" class="btn btn--primary">
+                    <i class="fas fa-envelope"></i> Consultar Ahora
+                </a>
+                <a href="#servicios" class="btn btn--outline">
+                    <i class="fas fa-list"></i> Ver Servicios
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTRO SECTION -->
+    <section class="intro" id="nosotros">
+        <div class="container">
+            <div class="intro__wrapper">
+                <div class="intro__image">
+                    <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=800&q=80" alt="Estudio Jurídico">
+                </div>
+
+                <div class="intro__content">
+                    <span class="section__subtitle">Sobre el Estudio</span>
+                    <h2>Asesoramiento Legal Integral</h2>
+                    <p>
+                        Estudio Jurídico Zavala, liderado por la Dra. Anahí Zavala, 
+                        ofrece servicios legales profesionales con matrícula habilitante 
+                        tanto a nivel provincial como federal.
+                    </p>
+                    <p>
+                        Nuestro compromiso es brindar asesoramiento legal de calidad, 
+                        con atención personalizada y soluciones efectivas para cada caso.
+                    </p>
+
+                    <div class="intro__credentials">
+                        <div class="credential-badge">
+                            <p class="credential-badge__title">Matrícula</p>
+                            <p class="credential-badge__text">Provincial</p>
+                        </div>
+                        <div class="credential-badge">
+                            <p class="credential-badge__title">Matrícula</p>
+                            <p class="credential-badge__text">Federal</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="services" id="servicios">
+        <div class="container">
+            <div class="services__header">
+                <span class="section__subtitle">Áreas de Práctica</span>
+                <h2 class="section__title">Nuestros Servicios</h2>
+                <p class="section__description">
+                    Asesoramiento legal especializado en múltiples áreas del derecho
+                </p>
+            </div>
+
+            <div class="services__grid">
+                <div class="service-card">
+                    <div class="service-card__icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3 class="service-card__title">Laboral</h3>
+                    <p class="service-card__description">
+                        Asesoramiento en relaciones laborales, despidos, indemnizaciones y conflictos
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-card__icon">
+                        <i class="fas fa-gavel"></i>
+                    </div>
+                    <h3 class="service-card__title">Penal</h3>
+                    <p class="service-card__description">
+                        Defensa penal, querella y representación en todas las instancias judiciales
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-card__icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="service-card__title">Familia</h3>
+                    <p class="service-card__description">
+                        Divorcios, cuota alimentaria, régimen de visitas y todo lo relacionado a derecho de familia
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-card__icon">
+                        <i class="fas fa-scroll"></i>
+                    </div>
+                    <h3 class="service-card__title">Sucesiones</h3>
+                    <p class="service-card__description">
+                        Tramitación de sucesiones, declaratorias de herederos y división de bienes
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-card__icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3 class="service-card__title">Inmobiliario</h3>
+                    <p class="service-card__description">
+                        Contratos de compraventa, locación y asesoramiento en operaciones inmobiliarias
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-card__icon">
+                        <i class="fas fa-trademark"></i>
+                    </div>
+                    <h3 class="service-card__title">Propiedad Intelectual</h3>
+                    <p class="service-card__description">
+                        Registro de marcas y protección de propiedad intelectual
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY SECTION -->
+    <section class="why">
+        <div class="container">
+            <div class="why__header">
+                <span class="section__subtitle">¿Por Qué Elegirnos?</span>
+                <h2 class="section__title">Nuestras Fortalezas</h2>
+            </div>
+
+            <div class="why__grid">
+                <div class="why-item">
+                    <div class="why-item__number">1</div>
+                    <div class="why-item__content">
+                        <h3>Doble Matrícula</h3>
+                        <p>Habilitación provincial y federal para mayor alcance y cobertura legal</p>
+                    </div>
+                </div>
+
+                <div class="why-item">
+                    <div class="why-item__number">2</div>
+                    <div class="why-item__content">
+                        <h3>Atención Personalizada</h3>
+                        <p>Cada caso recibe atención individual y dedicada</p>
+                    </div>
+                </div>
+
+                <div class="why-item">
+                    <div class="why-item__number">3</div>
+                    <div class="why-item__content">
+                        <h3>Amplia Experiencia</h3>
+                        <p>Años de trayectoria en múltiples áreas del derecho</p>
+                    </div>
+                </div>
+
+                <div class="why-item">
+                    <div class="why-item__number">4</div>
+                    <div class="why-item__content">
+                        <h3>Diligenciamientos</h3>
+                        <p>Gestión de cédulas, oficios y mandamientos de ley</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section class="cta">
+        <div class="cta__overlay"></div>
+        <div class="cta__content container">
+            <h2>¿Necesitas Asesoramiento Legal?</h2>
+            <p>
+                Estamos aquí para ayudarte con soluciones legales efectivas y profesionales
+            </p>
+            <a href="#contacto" class="btn btn--primary">
+                <i class="fas fa-phone"></i> Contactar Ahora
+            </a>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contacto">
+        <div class="container">
+            <div class="contact__header">
+                <span class="section__subtitle">Contacto</span>
+                <h2 class="section__title">Estamos Disponibles</h2>
+                <p class="section__description">
+                    Consultas por email y WhatsApp para tu comodidad
+                </p>
+            </div>
+
+            <div class="contact__wrapper">
+                <div class="contact__info">
+                    <h3>Información de Contacto</h3>
+                    
+                    <div class="contact-item">
+                        <div class="contact-item__icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-item__content">
+                            <h4>WhatsApp</h4>
+                            <p><a href="tel:+542966220058">2966 220058</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-item__icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-item__content">
+                            <h4>Email</h4>
+                            <p><a href="mailto:abogada.anahizavala@gmail.com">abogada.anahizavala@gmail.com</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-item__icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-item__content">
+                            <h4>Horario de Atención</h4>
+                            <p>Lunes a Viernes<br>de 9 a 18 hs</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form id="contactForm" class="contact__form">
+                    <h3>Enviar Consulta</h3>
+                    
+                    <div class="form__group">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                    </div>
+
+                    <div class="form__group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form__group">
+                        <label for="telefono">Teléfono</label>
+                        <input type="tel" id="telefono" name="telefono" required>
+                    </div>
+
+                    <div class="form__group">
+                        <label for="consulta">Consulta</label>
+                        <textarea id="consulta" name="consulta" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn--primary form__submit">
+                        Enviar Consulta <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAP SECTION -->
+    <section class="map">
+        <div class="map__container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3282.123456789!2d-65.3!3d-40.8!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sR%C3%ADo%20Negro%2C%20Argentina!5e0!3m2!1ses!2sar!4v1673000000000!5m2!1ses!2sar" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <div class="logo-wrapper">
+                        <img src="./logo.png" alt="Estudio Jurídico Zavala">
+                    </div>
+                    <p class="footer__description">
+                        Estudio Jurídico Zavala - Dra. Anahí Zavala. Asesoramiento legal integral 
+                        con matrícula provincial y federal.
+                    </p>
+                    <div class="footer__social">
+                        <a href="https://facebook.com/EstudiojuridicoZavala" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://instagram.com/estudiojuridicozavala" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="mailto:abogada.anahizavala@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer__section">
+                    <h4>Navegación</h4>
+                    <ul class="footer__links">
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#nosotros">Nosotros</a></li>
+                        <li><a href="#servicios">Servicios</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__section">
+                    <h4>Contacto</h4>
+                    <ul class="footer__links">
+                        <li><a href="tel:+542966220058">2966 220058</a></li>
+                        <li><a href="mailto:abogada.anahizavala@gmail.com">abogada.anahizavala@gmail.com</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p>&copy; 2026 Estudio Jurídico Zavala. Todos los derechos reservados.</p>
+                <p>Desarrollado por <a href="https://instagram.com/sageeDev" target="_blank">@sageeDev</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WHATSAPP FLOAT -->
+    <a href="https://wa.me/542966220058?text=Hola%2C%20necesito%20asesoramiento%20legal" class="whatsapp-float" id="whatsapp-float" target="_blank" aria-label="Contactar por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // Header scroll effect
+        const header = document.getElementById('header');
+        const whatsappFloat = document.getElementById('whatsapp-float');
+        
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+                whatsappFloat.classList.add('visible');
+            } else {
+                header.classList.remove('scrolled');
+                whatsappFloat.classList.remove('visible');
+            }
+        });
+
+        // Mobile menu toggle
+        const navToggle = document.getElementById('nav-toggle');
+        const navMenu = document.getElementById('nav-menu');
+        const navClose = document.getElementById('nav-close');
+
+        if (navToggle) {
+            navToggle.addEventListener('click', () => {
+                navMenu.classList.add('active');
+            });
+        }
+
+        if (navClose) {
+            navClose.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+            });
+        }
+
+        // Close menu when clicking on a link
+        const navLinks = document.querySelectorAll('.nav__link');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+            });
+        });
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Form submission
+        const contactForm = document.getElementById('contactForm');
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = new FormData(contactForm);
+            const data = {};
+            formData.forEach((value, key) => {
+                data[key] = value;
+            });
+            
+            // Redirect to WhatsApp with form data
+            const nombre = encodeURIComponent(data.nombre);
+            const email = encodeURIComponent(data.email);
+            const telefono = encodeURIComponent(data.telefono);
+            const consulta = encodeURIComponent(data.consulta);
+            
+            const whatsappMessage = `Hola, mi nombre es ${nombre}. 
+Email: ${email}
+Teléfono: ${telefono}
+Consulta: ${consulta}`;
+            
+            const whatsappURL = `https://wa.me/542966220058?text=${encodeURIComponent(whatsappMessage)}`;
+            
+            window.open(whatsappURL, '_blank');
+            contactForm.reset();
+        });
+    </script>
+
+</body>
+</html>
